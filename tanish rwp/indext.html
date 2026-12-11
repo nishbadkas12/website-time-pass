@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Knowledge Hub - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- # Navbar with Dropdown -->
+  <nav class="navbar navbar-expand-sm bg-dark navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Car Knowledge</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Cars</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="pantera.html">De Tomaso Pantera GTS</a></li>
+              <li><a class="dropdown-item" href="gt2rs.html">Porsche 911 GT2 RS</a></li>
+              <li><a class="dropdown-item" href="corvette.html">Chevrolet Corvette C7</a></li>
+              <li><a class="dropdown-item" href="ferrari458.html">Ferrari 458 Speciale</a></li>
+              <li><a class="dropdown-item" href="gtr.html">Nissan GT-R R35</a></li>
+              <li><a class="dropdown-item" href="918spyder.html">Porsche 918 Spyder</a></li>
+              <li><a class="dropdown-item" href="mclaren720s.html">McLaren 720S</a></li>
+              <li><a class="dropdown-item" href="huracan.html">Lamborghini Huracán</a></li>
+              <li><a class="dropdown-item" href="audir8.html">Audi R8</a></li>
+              <li><a class="dropdown-item" href="gt350.html">Shelby GT350</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- # Container -->
+  <div class="container mt-5 pt-4">
+
+    <!-- # Jumbotron -->
+    <div class="mt-4 p-5 bg-dark text-white rounded">
+      <h1>Car Knowledge Hub</h1>
+      <p>Click any car below to open its dedicated specification and engineering page.</p>
+    </div>
+
+    <!-- # Alert -->
+    <div class="alert alert-success mt-3">
+      <strong>Database Loaded:</strong> 10 iconic supercars, hypercars, and muscle cars ready to explore.
+    </div>
+
+    <!-- # Carousel -->
+    <div id="demo" class="carousel slide mt-4" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+      </div>
+      <div class="carousel-inner rounded">
+        <div class="carousel-item active">
+          <img src="goh-rhy-yan-f_SDCASisgs-unsplash.jpg" alt="Ferrari 458 Speciale" class="d-block w-100" style="max-height: 420px; object-fit: cover;">
+        </div>
+        <div class="carousel-item">
+          <img src="olav-tvedt-6lSBynPRaAQ-unsplash.jpg" alt="McLaren 720S" class="d-block w-100" style="max-height: 420px; object-fit: cover;">
+        </div>
+        <div class="carousel-item">
+          <img src="paul-lichtblau-pQ0_oAtnDqI-unsplash.jpg" alt="Lamborghini Huracán" class="d-block w-100" style="max-height: 420px; object-fit: cover;">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- # Grid of All 10 Cars -->
+    <div class="row mt-4 g-3">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="7874552.jpg" class="card-img-top" alt="De Tomaso Pantera GTS" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">De Tomaso Pantera GTS</h5>
+            <p class="card-text">Italian coachwork with a 5.8L Ford V8.</p>
+            <a href="pantera.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="cash-macanaya-hSCrpBasAss-unsplash.jpg" class="card-img-top" alt="Porsche 911 GT2 RS" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Porsche 911 GT2 RS</h5>
+            <p class="card-text">700 hp twin-turbocharged flat-six.</p>
+            <a href="gt2rs.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="gian-gomez-SU6MbWxLozY-unsplash.jpg" class="card-img-top" alt="Chevrolet Corvette C7" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Chevrolet Corvette C7</h5>
+            <p class="card-text">Front-engine 6.2L LT1 V8 icon.</p>
+            <a href="corvette.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="goh-rhy-yan-f_SDCASisgs-unsplash.jpg" class="card-img-top" alt="Ferrari 458 Speciale" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Ferrari 458 Speciale</h5>
+            <p class="card-text">Naturally aspirated 4.5L V8.</p>
+            <a href="ferrari458.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="jonathan-gallegos-5FGqfV6UjzI-unsplash.jpg" class="card-img-top" alt="Nissan GT-R R35" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Nissan GT-R R35</h5>
+            <p class="card-text">AWD 3.8L twin-turbo V6 "Godzilla".</p>
+            <a href="gtr.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="klaus-birner-VjgovxGnqp4-unsplash.jpg" class="card-img-top" alt="Porsche 918 Spyder" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Porsche 918 Spyder</h5>
+            <p class="card-text">887 hp plug-in hybrid hypercar.</p>
+            <a href="918spyder.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="olav-tvedt-6lSBynPRaAQ-unsplash.jpg" class="card-img-top" alt="McLaren 720S" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">McLaren 720S</h5>
+            <p class="card-text">Carbon fiber Monocage II &amp; 4.0L V8.</p>
+            <a href="mclaren720s.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="paul-lichtblau-pQ0_oAtnDqI-unsplash.jpg" class="card-img-top" alt="Lamborghini Huracán" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Lamborghini Huracán</h5>
+            <p class="card-text">Naturally aspirated 5.2L V10.</p>
+            <a href="huracan.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="roberto-nickson-Yp9FdEqaCdk-unsplash.jpg" class="card-img-top" alt="Audi R8" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Audi R8</h5>
+            <p class="card-text">Quattro AWD 5.2L V10 supercar.</p>
+            <a href="audir8.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="tyler-clemmensen-c7Gay8ttJS0-unsplash.jpg" class="card-img-top" alt="Shelby GT350" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Ford Mustang Shelby GT350</h5>
+            <p class="card-text">5.2L flat-plane crank Voodoo V8.</p>
+            <a href="gt350.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+   <!-- ========================================================= -->
+<!-- # Detailed Car Sections (All 10 Cars)                     -->
+<!-- ========================================================= -->
+
+<!-- 1. De Tomaso Pantera GTS -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">1. De Tomaso Pantera GTS — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Introduced in 1973, the De Tomaso Pantera GTS combined Italian coachwork by Ghia with reliable American V8 muscle. Unlike earlier exotic supercars that required constant tuning, the Pantera used Ford's 351 Cleveland V8, making it fast, loud, and mechanically straightforward.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 5.8L (5,763 cc) Ford 351 Cleveland V8</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 330 PS (326 bhp) / 441 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> 5.8 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> ~256–290 km/h (159–180 mph)</li>
+          <li class="list-group-item"><strong>Curb Weight:</strong> ~1,370–1,382 kg</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Chassis:</strong> Unitized steel monocoque</li>
+          <li class="list-group-item"><strong>Transmission:</strong> 5-speed ZF manual transaxle</li>
+          <li class="list-group-item"><strong>Brakes:</strong> 4-wheel vented disc brakes</li>
+          <li class="list-group-item"><strong>GTS Upgrades:</strong> Flared wheel arches, matte black hood, and wider rear tires</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Porsche 911 GT2 RS -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">2. Porsche 911 GT2 RS — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Built from 2017 to 2019 (991.2 generation), the Porsche 911 GT2 RS was the most powerful road-going 911 of its era. Sending 700 hp strictly to the rear wheels, it set a Nürburgring Nordschleife production car lap record of 6:47.3.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 3.8L Twin-Turbocharged Flat-Six</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 700 PS (690 hp) / 750 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> 2.8 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> 340 km/h (211 mph)</li>
+          <li class="list-group-item"><strong>Curb Weight:</strong> 1,470 kg (DIN)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Transmission:</strong> 7-speed PDK dual-clutch (no manual option)</li>
+          <li class="list-group-item"><strong>Cooling:</strong> Water-spray intercooler cooling system</li>
+          <li class="list-group-item"><strong>Brakes:</strong> Porsche Ceramic Composite Brakes (PCCB)</li>
+          <li class="list-group-item"><strong>Materials:</strong> Carbon-fiber hood, roof, fenders, and rear wing</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3. Chevrolet Corvette C7 -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">3. Chevrolet Corvette C7 — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Produced from 2014 to 2019, the C7 Stingray revived the classic Stingray name and marked the final front-engine, rear-wheel-drive Corvette generation before Chevrolet moved to a mid-engine layout with the C8.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 6.2L LT1 Naturally Aspirated V8</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 455 hp / 624 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> ~3.7 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> ~305 km/h (190 mph)</li>
+          <li class="list-group-item"><strong>Curb Weight:</strong> ~1,496 kg</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Frame:</strong> Hydroformed aluminum spaceframe</li>
+          <li class="list-group-item"><strong>Transmission:</strong> 7-speed manual with Active Rev Matching</li>
+          <li class="list-group-item"><strong>Bodywork:</strong> Carbon-fiber hood and removable roof panel</li>
+          <li class="list-group-item"><strong>Weight Balance:</strong> Near 50:50 front-to-rear distribution</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 4. Ferrari 458 Speciale -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">4. Ferrari 458 Speciale — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Built between 2013 and 2015, the 458 Speciale is the hardcore, track-focused evolution of the 458 Italia. It is celebrated as one of the finest naturally aspirated mid-engine V8 Ferraris ever produced, screaming all the way to 9,000 RPM.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 4.5L (4,497 cc) Naturally Aspirated V8</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 597 hp @ 9,000 RPM / 540 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> 3.0 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> 325 km/h (202 mph)</li>
+          <li class="list-group-item"><strong>Kerb Weight:</strong> 1,290 kg (dry)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Transmission:</strong> 7-speed F1 dual-clutch (0.06s shifts)</li>
+          <li class="list-group-item"><strong>Electronics:</strong> Side Slip Angle Control (SSC)</li>
+          <li class="list-group-item"><strong>Aerodynamics:</strong> Active front and rear aero flaps</li>
+          <li class="list-group-item"><strong>Brakes:</strong> Brembo CCM-R carbon-ceramic discs</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 5. Nissan GT-R R35 -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">5. Nissan GT-R R35 — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Launched in 2007, the R35 GT-R earned the nickname "Godzilla" by outperforming European exotics at a fraction of the price. Its advanced all-wheel-drive system and twin-turbo V6 deliver brutal off-the-line acceleration.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 3.8L VR38DETT Twin-Turbo V6</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 565 hp / 633 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> ~2.7 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> ~315 km/h (196 mph)</li>
+          <li class="list-group-item"><strong>Curb Weight:</strong> ~1,750 kg</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Drivetrain:</strong> ATTESA E-TS rear-biased AWD</li>
+          <li class="list-group-item"><strong>Transmission:</strong> 6-speed dual-clutch rear transaxle</li>
+          <li class="list-group-item"><strong>Craftsmanship:</strong> Hand-assembled by a single Takumi master</li>
+          <li class="list-group-item"><strong>Telemetry:</strong> Built-in multi-function G-force &amp; boost display</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 6. Porsche 918 Spyder -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">6. Porsche 918 Spyder — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Limited to 918 units, the Porsche 918 Spyder is part of the legendary "Holy Trinity" of hybrid hypercars. It pairs a high-revving, motorsport-derived V8 with two electric motors for instant torque and all-wheel-drive traction.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Powertrain:</strong> 4.6L V8 + Dual Electric Motors</li>
+          <li class="list-group-item"><strong>Combined Output:</strong> 887 hp / 1,280 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> 2.6 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> 345 km/h (214 mph)</li>
+          <li class="list-group-item"><strong>Curb Weight:</strong> ~1,674 kg</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Monocoque:</strong> Full carbon-fiber reinforced polymer (CFRP)</li>
+          <li class="list-group-item"><strong>Exhaust:</strong> Top-mounted "hot-vee" exhaust pipes</li>
+          <li class="list-group-item"><strong>Steering:</strong> Rear-axle steering for sharper cornering</li>
+          <li class="list-group-item"><strong>EV Mode:</strong> Can drive silently on electric power alone</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 7. McLaren 720S -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">7. McLaren 720S — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Inspired by the teardrop shape for maximum aerodynamic efficiency, the McLaren 720S uses a carbon-fiber Monocage II chassis and dihedral butterfly doors. It is renowned for its blistering straight-line speed and 360-degree cabin visibility.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 4.0L M840T Twin-Turbo V8</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 720 PS (710 hp) / 770 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> 2.9 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> 341 km/h (212 mph)</li>
+          <li class="list-group-item"><strong>Kerb Weight:</strong> 1,419 kg (DIN)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Chassis:</strong> Carbon-fiber Monocage II</li>
+          <li class="list-group-item"><strong>Suspension:</strong> Proactive Chassis Control II</li>
+          <li class="list-group-item"><strong>Aerodynamics:</strong> Full-width active rear wing &amp; airbrake</li>
+          <li class="list-group-item"><strong>Design:</strong> "Eye socket" headlights double as air intakes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 8. Lamborghini Huracán -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">8. Lamborghini Huracán — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Introduced in 2014 as the successor to the Gallardo, the Lamborghini Huracán pairs dramatic angular styling with a naturally aspirated 5.2-liter V10 engine. Its lightning-fast dual-clutch gearbox makes it both ferocious on track and easy to drive daily.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 5.2L Naturally Aspirated V10</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> ~630 hp / 600 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> ~2.9 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> 325 km/h (202 mph)</li>
+          <li class="list-group-item"><strong>Dry Weight:</strong> ~1,422 kg</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Chassis:</strong> Hybrid aluminum and carbon-fiber structure</li>
+          <li class="list-group-item"><strong>Transmission:</strong> 7-speed LDF dual-clutch</li>
+          <li class="list-group-item"><strong>Drive Modes:</strong> ANIMA selector (Strada, Sport, Corsa)</li>
+          <li class="list-group-item"><strong>Brakes:</strong> Standard carbon-ceramic brake discs</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 9. Audi R8 -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">9. Audi R8 — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Sharing its platform and 5.2L V10 engine with the Lamborghini Huracán, the Audi R8 is famous for blending supercar performance with everyday comfort, refined ergonomics, and all-weather Quattro all-wheel-drive confidence.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 5.2L (5,204 cc) FSI V10</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 562–612 hp / 560–580 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> 3.1–3.4 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> 324–331 km/h (201–206 mph)</li>
+          <li class="list-group-item"><strong>Curb Weight:</strong> ~1,650–1,685 kg</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Frame:</strong> Audi Space Frame (aluminum &amp; carbon fiber)</li>
+          <li class="list-group-item"><strong>Transmission:</strong> 7-speed S tronic dual-clutch</li>
+          <li class="list-group-item"><strong>Lubrication:</strong> Dry-sump oil system for low center of gravity</li>
+          <li class="list-group-item"><strong>Interior:</strong> Audi Virtual Cockpit digital gauge cluster</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 10. Ford Mustang Shelby GT350 -->
+<div class="mt-5">
+  <div class="card mb-3">
+    <div class="card-header bg-dark text-white">10. Ford Mustang Shelby GT350 — History &amp; Overview</div>
+    <div class="card-body">
+      <p class="mb-0">Built for the track rather than just the drag strip, the Shelby GT350 features Ford's bespoke 5.2-liter "Voodoo" V8. Its flat-plane crankshaft allows it to rev to 8,250 RPM, producing an exotic, high-pitched exhaust note rarely heard in American muscle cars.</p>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-primary text-white">Detailed Specifications</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Engine:</strong> 5.2L "Voodoo" Flat-Plane Crank V8</li>
+          <li class="list-group-item"><strong>Power &amp; Torque:</strong> 526 hp @ 7,500 RPM / 582 Nm</li>
+          <li class="list-group-item"><strong>0–100 km/h:</strong> ~4.3 seconds</li>
+          <li class="list-group-item"><strong>Top Speed:</strong> ~280 km/h (175 mph)</li>
+          <li class="list-group-item"><strong>Curb Weight:</strong> ~1,705 kg</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-header bg-secondary text-white">Chassis &amp; Highlights</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Transmission:</strong> 6-speed Tremec TR-3160 manual</li>
+          <li class="list-group-item"><strong>Suspension:</strong> MagneRide adaptive damping system</li>
+          <li class="list-group-item"><strong>Brakes:</strong> Brembo 6-piston front calipers</li>
+          <li class="list-group-item"><strong>Redline:</strong> 8,250 RPM naturally aspirated</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+    <!-- # Form with Validation -->
+    <form action="#" class="was-validated mt-5 mb-5 p-4 bg-white border rounded">
+      <p class="h4 mb-3">Join the Car Knowledge Club</p>
+      <div class="mb-3">
+        <label for="carSelect" class="form-label">Favorite Engine:</label>
+        <select class="form-select" id="carSelect">
+          <option>V8</option>
+          <option>V10</option>
+          <option>Flat-Six</option>
+          <option>Twin-Turbo V6</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="uname" class="form-label">Username:</label>
+        <input type="text" class="form-control" id="uname" placeholder="Enter username" name="uname" required>
+        <div class="valid-feedback">Valid.</div>
+        <div class="invalid-feedback">Please fill out this field.</div>
+      </div>
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" id="myCheck" required>
+        <label class="form-check-label" for="myCheck">I agree to receive weekly car specs.</label>
+        <div class="valid-feedback">Valid.</div>
+        <div class="invalid-feedback">Check this checkbox to continue.</div>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
